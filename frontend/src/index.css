@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+    font-family: Outfit, sans-serif;
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+.active hr{
+    @apply block
+}
+
+::-webkit-scrollbar{
+    @apply hidden
+}
+
+/* Large-screen consistency helper */
+.app-shell{
+    width: min(100%, 1440px);
+    margin-inline: auto;
+}
+
+html, body, body * {
+  user-select: none !important;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    background: #ffffff;
+    color: #1f2937;
+      cursor: default;
+
+}
+
+
+a,
+button,
+[role="button"],
+.nav-btn,
+.contact-btn,
+.blog-btn,
+.read-btn {
+  cursor: pointer !important;
+}
+
+/* Form fields */
+input,
+textarea {
+  user-select: text !important;
+  cursor: text !important;
+}

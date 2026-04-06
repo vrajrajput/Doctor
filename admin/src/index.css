@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::-webkit-scrollbar {
+  @apply hidden;
+}
+
+* {
+  font-family: 'Outfit', sans-serif;
+  user-select: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  cursor: default;
+}
+
+/* Tailwind cursor-pointer ko forcefully kaam karane ke liye */
+.cursor-pointer,
+[class*="cursor-pointer"] {
+  cursor: pointer !important;
+}
+
+/* Clickable elements */
+a,
+button,
+[role="button"] {
+  cursor: pointer !important;
+}
+
+/* Form fields */
+input,
+textarea,
+select {
+  user-select: text !important;
+  cursor: text !important;
+}
